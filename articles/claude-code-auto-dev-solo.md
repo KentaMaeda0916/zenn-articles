@@ -3,7 +3,7 @@ title: "スマホで Issue を作り、Mac の前で /issue-work。個人で 4 �
 emoji: "🏭"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["claudecode", "github", "個人開発", "ios", "自動化"]
-published: false
+published: true
 ---
 
 個人で iOS / macOS アプリを 4 本並行して開発しています。コードはほぼ Claude Code が書いていて、私がやることは「思いついたことを Issue にする」「Mac の前で実装を走らせる」「確認してリリースする」の 3 つになりました。
